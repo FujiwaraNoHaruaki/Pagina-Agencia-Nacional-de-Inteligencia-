@@ -1,0 +1,199 @@
+  <style>
+    .blue-bg { background-color: #003366; } /* Dark Blue */
+    .gray-bg { background-color: #333333; } /* Dark Gray */
+  </style>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencia Nacional de Inteligencia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header id="navbar" class="navbar">
+    <div class="logo">
+      <img src="assets/logo-ani.png" alt="Logo ANI" class="logo-img">
+      <span class="logo-text">ANI_SYSTEM</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#mainfunction">Función principal</a></li>
+        <li><a href="#about">Quiénes Somos</a></li>
+        <li><a href="#operations">Operaciones</a></li>
+        <li><a href="#divisions">Divisiones</a></li>
+        <li><a href="#postulation">Postulación</a></li>
+
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="hero" class="hero-section" style="background-image: url('assets/Inteligencia.png');">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">AGENCIA NACIONAL DE INTELIGENCIA</h1>
+        <h2 class="hero-subtitle">Honestidad, Lealtad y Justicia.</h2>
+        <div class="scan-line"></div>
+        <div class="terminal-effect" id="terminal-effect"></div>
+      </div>
+    </section>
+        <section id="mainfunction" class="mainfunction-section">
+          <div class="mainfunction-container">
+            <div class="mainfunction-image">
+              <!-- Imagen aquí -->
+              <img src="assets/LogoCiervoAguila.png" alt="Función principal" class="mainfunction-img" />
+            </div>
+            <div class="mainfunction-content">
+              <h2>Función principal</h2>
+              <p>
+                El Servicio de Inteligencia es responsable de la seguridad interna y externa del ejército chileno. Actúa como una unidad especializada encargada de recopilar, analizar y administrar información relevante para la toma de decisiones estratégicas dentro de la institución. A través de la vigilancia, el monitoreo de posibles riesgos y la evaluación constante del entorno, contribuye a mantener la estabilidad operativa y la protección de los intereses institucionales.<br><br>
+                Se presenta como una organización estable, madura, disciplinada y activa, caracterizada por la preparación y profesionalismo de su personal. Su estructura permite coordinar diversas tareas relacionadas con la obtención y el análisis de información, así como el apoyo a otras unidades en situaciones que requieran evaluación estratégica o manejo de datos sensibles.<br><br>
+                Aunque la ANI es el organismo encargado de realizar las labores de inteligencia, su personal está bien capacitado para realizar cualquier tipo de labor. Gracias a su formación y disciplina, sus miembros pueden desempeñar funciones de apoyo operativo, supervisión, análisis o coordinación cuando la situación lo requiere, contribuyendo al funcionamiento eficiente de la institución en distintos escenarios.
+              </p>
+            </div>
+          </div>
+        </section>
+    <section id="about" class="about-section blue-bg">
+      <h2>Quiénes Somos</h2>
+      <div class="about-cards">
+        <div class="about-card" data-type="mision">
+          <h3>Misión</h3>
+          <p class="about-short">Proteger la seguridad nacional mediante inteligencia estratégica y operaciones confidenciales.</p>
+          <div class="about-full" style="display:none;">
+            Proteger la seguridad nacional mediante inteligencia estratégica y operaciones confidenciales. A través del análisis oportuno de información, la coordinación interdivisional y el uso responsable de herramientas tecnológicas, la agencia trabaja para identificar, prevenir y neutralizar amenazas que puedan afectar la estabilidad de EDC, la integridad de sus instituciones y la seguridad sus miembros.
+          </div>
+        </div>
+        <div class="about-card" data-type="vision">
+          <h3>Visión</h3>
+          <p class="about-short">Ser la agencia líder en inteligencia a nivel de "Robloxian Armys".</p>
+          <div class="about-full" style="display:none;">
+            Ser la agencia líder en inteligencia a nivel de "Robloxian Armys", anticipando y neutralizando amenazas emergentes. Mediante el desarrollo constante de capacidades analíticas, operativas y tecnológicas, se busca consolidar un sistema de inteligencia moderno, eficiente y confiable, capaz de adaptarse a los desafíos del entorno nacional e internacional y de contribuir a la toma de decisiones estratégicas de EDC.
+          </div>
+        </div>
+        <div class="about-card" data-type="principios">
+          <h3>Principios</h3>
+          <p class="about-short">Integridad, confidencialidad, eficiencia y compromiso con EDC.</p>
+          <div class="about-full" style="display:none;">
+            Integridad, confidencialidad, eficiencia y compromiso con EDC. Estos principios orientan cada una de las acciones de la agencia, garantizando que la información sea gestionada con responsabilidad, que las operaciones se realicen bajo estrictos estándares profesionales y que cada miembro actúe con lealtad institucional, disciplina y respeto por la seguridad y los intereses superiores de EDC.
+          </div>
+        </div>
+        <div id="about-modal" class="about-modal">
+          <div class="about-modal-content">
+            <span class="about-modal-close">&times;</span>
+            <h3 id="about-modal-title"></h3>
+            <p id="about-modal-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="operations" class="operations-section gray-bg">
+      <h2 style="text-align: center;">Operaciones</h2>
+      <div class="operations-grid">
+        <div class="operation-card">
+          <img src="assets/PropagandaANI x provic 10.png" alt="Operación CL-4830">
+          <div class="operation-overlay">
+            <h3>Operación CL-4830</h3>
+            <p>Infiltración táctica en zona hostil.</p>
+          </div>
+        </div>
+        <div class="operation-card">
+          <img src="assets/Operacion2.png" alt="Operación Sentinel">
+          <div class="operation-overlay">
+            <h3>Operación Sentinel</h3>
+            <p>Vigilancia y protección de activos clave.</p>
+          </div>
+        </div>
+        <div class="operation-card">
+          <img src="assets/CLASIFICADO.png" alt="Operación Silent Watch">
+          <div class="operation-overlay">
+            <h3>Operación Silent Watch</h3>
+            <p>Supervisión encubierta de comunicaciones.</p>
+          </div>
+        </div>
+      </div>
+      <div id="operation-modal" class="classified-modal">
+        <div class="modal-content" style="color: #b91c1c; border: 2px solid #b91c1c;">
+          <span class="close-operation-modal" style="color: #b91c1c; cursor:pointer; position:absolute; top:1.2rem; right:1.5rem; font-size:2rem; font-weight:700;">&times;</span>
+          <h3 id="operation-modal-title" style="color: #b91c1c;">ACCESS RESTRICTED</h3>
+          <p id="operation-modal-text" style="color: #b91c1c;">LEVEL 3 CLEARANCE REQUIRED</p>
+        </div>
+      </div>
+    </section>
+    <section id="divisions" class="divisions-section blue-bg">
+      <h2>Divisiones</h2>
+      <div class="divisions-cards">
+        <div class="division-card" data-division="task">
+          <h3>UNIDAD TASK FORCES 134°</h3>
+        </div>
+        <div class="division-card" data-division="forense">
+          <h3>AGENTE FORENSE A.N.I</h3>
+        </div>
+        <div class="division-card" data-division="instructor">
+          <h3>INSTRUCTOR EDI</h3>
+        </div>
+      </div>
+      <div id="division-modal" class="about-modal">
+        <div class="about-modal-content" id="division-modal-content">
+          <span class="about-modal-close" id="division-modal-close">&times;</span>
+          <h3 id="division-modal-title"></h3>
+          <p id="division-modal-text"></p>
+          <img id="division-modal-img" src="" alt="Imagen división" style="max-width: 480px; width: 100%; margin: 2rem auto 0 auto; display: block; border-radius: 1.2rem;" />
+        </div>
+      </div>
+    </section>
+    <section id="postulation" class="admission-section gray-bg">
+      <h2 class="admission-title">PROCESO DE ADMISIÓN – ESCUELA DE INTELIGENCIA</h2>
+      <div class="admission-images-row">
+        <img src="assets/Admision1.png" alt="Entrenamiento institucional" class="admission-img" />
+        <img src="assets/Admision2.png" alt="Reunión estratégica" class="admission-img" />
+      </div>
+      <div class="admission-columns">
+        <div class="admission-col left">
+          <h3>Proceso de admisión EDI</h3>
+          <ol class="admission-list">
+            <li>Se anuncia la postulación mediante propaganda y convocatoria dentro de la institución.</li>
+            <li>Se manda la información correspondiente a los interesados en formar parte de la Escuela de Inteligencia.</li>
+            <li>Los aspirantes deben realizar su postulación mediante el formulario oficial.</li>
+            <li>Una vez enviado el formulario, los postulantes pasan por una evaluación inicial donde se determina si cumplen los requisitos establecidos.</li>
+            <li>Si el postulante es aceptado, ingresa a la Escuela de Inteligencia (EDI) para iniciar su proceso de formación.</li>
+            <li>Durante su formación, el aspirante adquiere conocimientos en análisis, inteligencia operativa y trabajo estratégico.</li>
+            <li>Al finalizar su formación, el agente se gradúa con el rango de AGENTE FORENSE.</li>
+          </ol>
+        </div>
+        <div class="admission-col right">
+          <h3>Requisitos de ingreso</h3>
+          <ul class="admission-list requirements">
+            <li>Llevar en EDC mínimo 4 meses</li>
+            <li>Ser cabo de primera</li>
+            <li>Ser mayor de 14 años</li>
+            <li>Tener disponibilidad en VoiceChat</li>
+            <li>Tener buena gramática y ortografía</li>
+            <li>No haber estado en blacklist divisionalmente o en EDC</li>
+            <li>No tener contacto blacklist</li>
+            <li>Nulo contacto con agencias externas</li>
+            <li>Separar amistades de trabajo</li>
+            <li>Lealtad indiscutible a la agencia</li>
+            <li>Habilidades de análisis</li>
+            <li>Discreción y confidencialidad</li>
+            <li>Trabajo en equipo</li>
+            <li>Adaptabilidad</li>
+          </ul>
+        </div>
+      </div>
+      <div class="admission-btn-row">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSei2kfAJ6mTrUHiMGpRWXi0kfUAQ2u1Sg-LRLgYbnI2Lm9RSw/viewform?usp=dialog" target="_blank" class="admission-btn">POSTULAR A LA ESCUELA DE INTELIGENCIA</a>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <p>Agencia Nacional de Inteligencia</p>
+    <p>Confidential Internal System</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
